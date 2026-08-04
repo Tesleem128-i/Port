@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Olatundun Muhammed Tesleem — Founder, DROP · Full-Stack Developer · Data Analyst</title>
+<meta name="description" content="Portfolio of Olatundun Muhammed Tesleem — Founder of DROP, full-stack developer, data analyst and software engineer.">
+
+<link rel="icon" href="{{ url_for('static', filename='images/logo.png') }}">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;600;700;800;900&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+<!-- cursor-following droplet -->
+<div class="cursor-drop" id="cursorDrop"></div>
+
+<!-- progress rail -->
+<div class="progress-rail"><div class="progress-fill" id="progressFill"></div></div>
+
+<div class="grain"></div>
+
+<nav class="nav" id="siteNav">
+  <a href="#top" class="nav-brand">
+    <img src="{{ url_for('static', filename='images/logo.png') }}" alt="DROP logo" class="nav-logo">
+  </a>
+  <div class="nav-links">
+    <a href="#work">Work</a>
+    <a href="#about">About</a>
+    <a href="#stack">Stack</a>
+    <a href="#credentials">Credentials</a>
+    <a href="#contact" class="nav-cta">Say hello</a>
+  </div>
+  <button class="nav-burger" id="navBurger" aria-label="Open menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<main id="top">
+
+  <!-- ================= HERO ================= -->
+  <section class="hero">
+    <canvas id="scene"></canvas>
+    <div class="hero-veil"></div>
+
+    <div class="hero-content">
+      <p class="eyebrow" data-reveal>Lagos, Nigeria · Building at the edge of AI &amp; data</p>
+      <h1 class="hero-name" data-reveal>
+        <span class="line">Olatundun</span>
+        <span class="line">Muhammed <em>Tesleem</em></span>
+      </h1>
+
+      <div class="role-cycle" data-reveal aria-live="polite">
+        <span class="role-prefix">I am the</span>
+        <span class="role-track" id="roleTrack">
+          <span class="role-item is-active">Founder of DROP</span>
+          <span class="role-item">Full-Stack Developer</span>
+          <span class="role-item">Data Analyst</span>
+          <span class="role-item">Software Engineer</span>
+        </span>
+      </div>
+
+      <p class="hero-sub" data-reveal>
+        I design and ship full-stack, AI-powered products end to end — backend,
+        frontend, data and deployment — with a habit of turning raw ideas into
+        cinematic, working software.
+      </p>
+
+      <div class="hero-actions" data-reveal>
+        <a href="#work" class="btn btn-primary">
+          <span>View my work</span>
+        </a>
+        <a href="#contact" class="btn btn-ghost">
+          <span>Let's talk</span>
+        </a>
+      </div>
+
+      <div class="hero-meta" data-reveal>
+        <a href="https://github.com/Tesleem128-i" target="_blank" rel="noopener" class="meta-chip">
+          <svg viewBox="0 0 16 16" width="16" height="16" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>
+          Tesleem128-i
+        </a>
+        <a href="https://drop2-0m82.onrender.com" target="_blank" rel="noopener" class="meta-chip">
+          <span class="meta-dot"></span> DROP — live product
+        </a>
+        <span class="meta-chip meta-chip--static">PCED™ Certified Data Analyst</span>
+      </div>
+    </div>
+
+    <div class="scroll-cue" data-reveal>
+      <span>Scroll</span>
+      <div class="scroll-cue-line"></div>
+    </div>
+  </section>
+
+  <!-- ================= ABOUT ================= -->
+  <section class="about" id="about">
+    <div class="section-frame">
+      <p class="section-eyebrow" data-reveal>01 · About</p>
+      <h2 class="section-title" data-reveal>
+        One person, the whole stack — from a spark of data to a shipped product.
+      </h2>
+
+      <div class="about-grid">
+        <p class="about-copy" data-reveal>
+          I'm Olatundun Muhammed Tesleem — a founder, full-stack developer and
+          certified data analyst based in Nigeria. I build AI-powered web
+          platforms solo: architecting the backend, designing the interface,
+          modelling the data and shipping to production myself. My most
+          recent build is <strong>DROP</strong>, an adaptive AI learning
+          platform I founded to help people teach better and learn deeper.
+        </p>
+        <p class="about-copy" data-reveal>
+          I move comfortably between disciplines — Flask and PostgreSQL on
+          the backend, hand-built cinematic interfaces on the front end,
+          Groq and Gemini for AI reasoning, and Python for the data analysis
+          that keeps every decision honest. I like products that feel
+          premium and deliberate, not templated.
+        </p>
+      </div>
+
+      <div class="about-roles" data-reveal>
+        <div class="role-card">
+          <span class="role-card-index">Founder</span>
+          <p>Built and lead <strong>DROP</strong> from concept to a live,
+          deployed product — brand, architecture and roadmap included.</p>
+        </div>
+        <div class="role-card">
+          <span class="role-card-index">Full-Stack Developer</span>
+          <p>Flask, PostgreSQL, SQLAlchemy, HTML/CSS/JS — backend to
+          interface, designed and deployed independently.</p>
+        </div>
+        <div class="role-card">
+          <span class="role-card-index">Data Analyst</span>
+          <p>PCED™-certified by the Python Institute; I model, clean and
+          reason over data before I ever write a line of product code.</p>
+        </div>
+        <div class="role-card">
+          <span class="role-card-index">Software Engineer</span>
+          <p>Comfortable owning an entire system — APIs, auth, security
+          hardening, and production deployments on Render.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= WORK / DROP ================= -->
+  <section class="work" id="work">
+    <div class="section-frame">
+      <p class="section-eyebrow" data-reveal>02 · Featured work</p>
+      <h2 class="section-title" data-reveal>DROP — teach better, learn deeper.</h2>
+
+      <div class="project-card" data-reveal data-tilt>
+        <div class="project-visual">
+          <img src="{{ url_for('static', filename='images/logo.png') }}" alt="DROP logo" class="project-logo">
+        </div>
+        <div class="project-info">
+          <p class="project-tag">AI-powered adaptive learning platform · Founder</p>
+          <h3>DROP</h3>
+          <p class="project-desc">
+            DROP is an AI-powered adaptive learning platform built on Flask,
+            PostgreSQL and the Groq API. It reasons about how a learner is
+            doing and adapts its teaching in response — built solo,
+            end to end, and deployed live on Render.
+          </p>
+          <ul class="project-tech">
+            <li>Flask</li>
+            <li>PostgreSQL</li>
+            <li>SQLAlchemy</li>
+            <li>Groq API</li>
+            <li>Render</li>
+          </ul>
+          <div class="project-links">
+            <a href="https://drop2-0m82.onrender.com" target="_blank" rel="noopener" class="btn btn-primary btn-sm">
+              <span>Visit DROP</span>
+            </a>
+            <a href="https://github.com/Tesleem128-i" target="_blank" rel="noopener" class="btn btn-ghost btn-sm">
+              <span>View GitHub</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= STACK ================= -->
+  <section class="stack" id="stack">
+    <div class="section-frame">
+      <p class="section-eyebrow" data-reveal>03 · Tools of the trade</p>
+      <h2 class="section-title" data-reveal>What I build with.</h2>
+
+      <div class="stack-columns">
+        <div class="stack-col" data-reveal data-tilt>
+          <h4>Backend</h4>
+          <ul>
+            <li>Python / Flask</li>
+            <li>PostgreSQL</li>
+            <li>SQLAlchemy</li>
+            <li>REST APIs</li>
+          </ul>
+        </div>
+        <div class="stack-col" data-reveal data-tilt>
+          <h4>Frontend</h4>
+          <ul>
+            <li>HTML5 / CSS3</li>
+            <li>JavaScript</li>
+            <li>Three.js</li>
+            <li>Responsive UI</li>
+          </ul>
+        </div>
+        <div class="stack-col" data-reveal data-tilt>
+          <h4>AI &amp; Data</h4>
+          <ul>
+            <li>Groq API</li>
+            <li>Gemini API</li>
+            <li>Data Analysis (Python)</li>
+            <li>Pandas / NumPy</li>
+          </ul>
+        </div>
+        <div class="stack-col" data-reveal data-tilt>
+          <h4>Ops &amp; Deployment</h4>
+          <ul>
+            <li>Render</li>
+            <li>Brevo (Email)</li>
+            <li>Git / GitHub</li>
+            <li>OPay Integration</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CREDENTIALS ================= -->
+  <section class="credentials" id="credentials">
+    <div class="section-frame">
+      <p class="section-eyebrow" data-reveal>04 · Credentials</p>
+      <h2 class="section-title" data-reveal>Certified, not just self-taught.</h2>
+
+      <div class="cert-card" data-reveal data-tilt>
+        <div class="cert-badge">
+          <svg viewBox="0 0 64 64" width="56" height="56">
+            <circle cx="32" cy="32" r="30" fill="none" stroke="url(#certGrad)" stroke-width="3"/>
+            <path d="M20 33l8 8 16-18" fill="none" stroke="url(#certGrad)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <defs>
+              <linearGradient id="certGrad" x1="0" y1="0" x2="64" y2="64">
+                <stop offset="0" stop-color="#8b5cf6"/>
+                <stop offset="1" stop-color="#3b82f6"/>
+              </linearGradient>
+            </defs>
+          </svg>
+        </div>
+        <div class="cert-body">
+          <p class="cert-issuer">Python Institute — Data Science Track</p>
+          <h3>PCED™ — Certified Entry-Level Data Analyst with Python</h3>
+          <p class="cert-id">Certificate ID: <span class="cert-code" id="certCode">Sc6s.DoSA.7nYq</span> · Certified February 28, 2025</p>
+          <div class="cert-actions">
+            <button type="button" class="cert-copy" id="certCopyBtn">Copy code</button>
+            <a href="https://verify.openedg.org" target="_blank" rel="noopener" class="cert-verify">Verify at verify.openedg.org →</a>
+          </div>
+          <p class="cert-hint">Paste the copied code into the "Enter Credential Code" field on OpenEDG's site.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CONTACT ================= -->
+  <section class="contact" id="contact">
+    <canvas id="sceneContact"></canvas>
+    <div class="contact-veil"></div>
+    <div class="section-frame">
+      <p class="section-eyebrow" data-reveal>05 · Get in touch</p>
+      <h2 class="section-title" data-reveal>Have something worth building?</h2>
+      <p class="contact-sub" data-reveal>
+        Send a message and it'll land straight in my inbox — no middlemen, just Brevo.
+      </p>
+
+      <form id="contactForm" class="contact-form" data-reveal novalidate>
+        <div class="form-row">
+          <div class="field">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" placeholder="Your name" required>
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="you@example.com" required>
+          </div>
+        </div>
+        <div class="field">
+          <label for="subject">Subject</label>
+          <input type="text" id="subject" name="subject" placeholder="What's this about?">
+        </div>
+        <div class="field">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" placeholder="Tell me a bit about it..." required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary" id="submitBtn">
+          <span>Send message</span>
+        </button>
+        <p class="form-status" id="formStatus" role="status"></p>
+      </form>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="section-frame footer-inner">
+      <img src="{{ url_for('static', filename='images/logo.png') }}" alt="DROP" class="footer-logo">
+      <p>© <span id="year"></span> Olatundun Muhammed Tesleem. Built solo, end to end.</p>
+      <div class="footer-links">
+        <a href="https://github.com/Tesleem128-i" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://drop2-0m82.onrender.com" target="_blank" rel="noopener">DROP</a>
+        <a href="#top">Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+</main>
+
+<script src="https://unpkg.com/three@0.160.0/build/three.min.js"></script>
+<script src="{{ url_for('static', filename='js/main.js') }}"></script>
+</body>
+</html>

@@ -1,0 +1,18 @@
+services:
+  - type: web
+    name: tesleem-portfolio
+    env: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn app:app
+    envVars:
+      - key: BREVO_API_KEY
+        sync: false
+      - key: TO_EMAIL
+        sync: false
+      - key: TO_NAME
+        value: Olatundun Muhammed Tesleem
+      - key: FROM_EMAIL
+        sync: false
+      - key: FROM_NAME
+        value: DROP Portfolio
